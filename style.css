@@ -1,0 +1,15 @@
+body {
+	margin: 0;
+	padding: 0;
+}
+.game {
+	border: 1px solid black;
+	overflow: visible;
+}
+.game-container {
+	height: 100vh;
+	width: 100vw;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
